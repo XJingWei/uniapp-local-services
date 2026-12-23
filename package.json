@@ -1,0 +1,32 @@
+{
+  "name": "uniapp-local-services",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "本地生活与同城服务小程序示例。用户可以按街区、服务类型和关键词找商家，查看未来三天的空档，预约或取消到店服务。uni-app 与 Java Spring Boot 实现，附双人同时预约同一时段的并发测试。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5030420261029002",
+    "@dcloudio/uni-components": "3.0.0-5030420261029002",
+    "@dcloudio/uni-h5": "3.0.0-5030420261029002",
+    "@dcloudio/uni-mp-weixin": "3.0.0-5030420261029002",
+    "vue": "3.4.21",
+    "vue-i18n": "9.14.5"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "3.0.0-5030420261029002",
+    "@dcloudio/uni-stacktracey": "3.0.0-5030420261029002",
+    "@dcloudio/vite-plugin-uni": "3.0.0-5030420261029002",
+    "@dcloudio/types": "3.4.31",
+    "@vue/runtime-core": "3.4.21",
+    "rollup": "4.14.3",
+    "vite": "5.2.8"
+  }
+}
